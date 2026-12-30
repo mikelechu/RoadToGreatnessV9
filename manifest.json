@@ -1,0 +1,18 @@
+{
+  "name": "Road to Greatness",
+  "short_name": "Greatness",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080611",
+  "theme_color": "#080611",
+  "description": "Your next level. Your journey.",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
